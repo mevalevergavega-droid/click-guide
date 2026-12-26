@@ -1,0 +1,30 @@
+{
+    "geode": "6.1.0",
+    "gd": {
+        "android": "2.2091"
+    },
+    "version": "v1.0.0",
+    "id": "yo.click-guide",
+    "name": "Click Guide",
+    "developer": "yo",
+    "description": "Te muestra cuando dar click y mantener",
+    "settings": {
+        "aic": {
+            "type": "bool",
+            "name": "Auto Input Correction",
+            "default": false
+        },
+        "sound": {
+            "type": "bool",
+            "name": "Sonido de click",
+            "default": true
+        },
+        "sound-lead": {
+            "type": "int",
+            "name": "Adelanto del sonido (ms)",
+            "default": 0,
+            "min": 0,
+            "max": 300
+        }
+    }
+}
