@@ -5,5 +5,12 @@
     "id": "yo.click-guide",
     "name": "Click Guide",
     "developer": "yo",
-    "description": "Te muestra cuando dar click y mantener"
+    "description": "Te muestra cuando dar click y mantener",
+    "settings": {
+        "aic": {
+            "type": "bool",
+            "name": "Auto Input Correction",
+            "default": false
+        }
+    }
 }
